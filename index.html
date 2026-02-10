@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INKSPIRE - Voice • Vision • Verse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Crimson+Pro:wght@300;400;600&family=Cinzel:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Background Pattern -->
+    <div class="background-pattern"></div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#home" class="nav-logo">INKSPIRE</a>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#join">Join Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-ornament"></div>
+        <h1 class="hero-logo">INKSPIRE</h1>
+        <p class="hero-tagline">VOICE • VISION • VERSE</p>
+        <p class="hero-description">
+            A place where thoughts turn into poetry, stories turn into friendships, and labels disappear.
+        </p>
+        <blockquote class="hero-quote">
+            Whether you write daily or only at 2 AM when life feels philosophical... you belong here.
+        </blockquote>
+        <a href="#join" class="cta-button">JOIN THE COMMUNITY</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title fade-in">Welcome to INKSPIRE</h2>
+        <div class="divider"></div>
+        <div class="about-content fade-in">
+            <p class="about-text">
+                INKSPIRE is more than a club—it's a sanctuary for creative minds. Born at JSS University,
+                we're a community where readers, writers, speakers, dreamers, and people who love ideas gather.
+            </p>
+            <p class="about-highlight">
+                "Bring your words. We'll bring the people who understand them."
+            </p>
+            <p class="about-text">
+                Here, feedback feels safe, creativity feels celebrated, and every voice matters.
+                Whether you pour your heart onto pages or simply love listening to those who do,
+                this is your space to explore, express, and connect.
+            </p>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events">
+        <h2 class="section-title fade-in">What We Do</h2>
+        <p class="section-subtitle fade-in">Explore the diverse activities that make INKSPIRE unique</p>
+        <div class="events-grid">
+            <div class="event-card fade-in">
+                <div class="event-icon">🎤</div>
+                <h3 class="event-title">Open Mic Events</h3>
+                <p class="event-description">Share your poetry, stories, and spoken word in a supportive environment
+                    where every voice is heard.</p>
+            </div>
+            <div class="event-card fade-in">
+                <div class="event-icon">✍️</div>
+                <h3 class="event-title">Creative Writing</h3>
+                <p class="event-description">Workshops and sessions to refine your craft, explore new genres, and unlock
+                    your creative potential.</p>
+            </div>
+            <div class="event-card fade-in">
+                <div class="event-icon">🌐</div>
+                <h3 class="event-title">Model UN</h3>
+                <p class="event-description">Engage in diplomatic discussions, debate global issues, and develop
+                    critical thinking skills.</p>
+            </div>
+            <div class="event-card fade-in">
+                <div class="event-icon">💬</div>
+                <h3 class="event-title">Debate Competitions</h3>
+                <p class="event-description">Sharpen your argumentative skills and learn to articulate ideas with
+                    confidence and clarity.</p>
+            </div>
+            <div class="event-card fade-in">
+                <div class="event-icon">📚</div>
+                <h3 class="event-title">Book & Movie Reviews</h3>
+                <p class="event-description">Analyze and discuss literature and cinema, exploring themes and
+                    storytelling techniques.</p>
+            </div>
+            <div class="event-card fade-in">
+                <div class="event-icon">💡</div>
+                <h3 class="event-title">TED Events</h3>
+                <p class="event-description">Inspiring talks and presentations on ideas worth spreading, fostering
+                    innovation and thought leadership.</p>
+            </div>
+            <div class="event-card fade-in">
+                <div class="event-icon">🎭</div>
+                <h3 class="event-title">Roleplay Activities</h3>
+                <p class="event-description">Step into different characters and scenarios, enhancing empathy and
+                    creative expression.</p>
+            </div>
+            <div class="event-card fade-in">
+                <div class="event-icon">🗣️</div>
+                <h3 class="event-title">Communication Skills</h3>
+                <p class="event-description">Build confidence in public speaking, presentation, and interpersonal
+                    communication.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Section -->
+    <section id="join" class="join-section">
+        <h2 class="section-title fade-in">Become Part of INKSPIRE</h2>
+        <div class="divider"></div>
+        <div class="join-content fade-in">
+            <p class="join-text">
+                Join a community where your thoughts matter, your words find wings, and your creativity finds home.
+            </p>
+            <div class="form-container">
+                <form id="registrationForm"
+                    action="https://docs.google.com/forms/d/e/1FAIpQLSfCKEv8LxkVSMTemubx1y5JumcyKtovqOvFZdKYLTuZN-VN0Q/formResponse"
+                    method="POST" target="_blank">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="entry.YOUR_EMAIL_ENTRY" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="entry.YOUR_NAME_ENTRY" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="branch">Branch *</label>
+                        <input type="text" id="branch" name="entry.YOUR_BRANCH_ENTRY" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="roll">Roll Number *</label>
+                        <input type="text" id="roll" name="entry.YOUR_ROLL_ENTRY" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Year *</label>
+                        <select name="entry.YOUR_YEAR_ENTRY" required>
+                            <option value="">Select Year</option>
+                            <option value="1st year">1st Year</option>
+                            <option value="2nd year">2nd Year</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Interested Fields *</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="openmic" name="entry.YOUR_INTERESTS_ENTRY"
+                                    value="Open mic events">
+                                <label for="openmic">Open Mic Events</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="mun" name="entry.YOUR_INTERESTS_ENTRY"
+                                    value="Model United Nations">
+                                <label for="mun">Model UN</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="writing" name="entry.YOUR_INTERESTS_ENTRY"
+                                    value="Creative writing">
+                                <label for="writing">Creative Writing</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="roleplay" name="entry.YOUR_INTERESTS_ENTRY"
+                                    value="Roleplay activities">
+                                <label for="roleplay">Roleplay Activities</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="debate" name="entry.YOUR_INTERESTS_ENTRY"
+                                    value="Debate competitions">
+                                <label for="debate">Debate Competitions</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="discussion" name="entry.YOUR_INTERESTS_ENTRY"
+                                    value="Group discussions">
+                                <label for="discussion">Group Discussions</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="ted" name="entry.YOUR_INTERESTS_ENTRY" value="TED events">
+                                <label for="ted">TED Events</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="interviews" name="entry.YOUR_INTERESTS_ENTRY"
+                                    value="Mock interviews">
+                                <label for="interviews">Mock Interviews</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="communication" name="entry.YOUR_INTERESTS_ENTRY"
+                                    value="Communication skills">
+                                <label for="communication">Communication Skills</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="reviews" name="entry.YOUR_INTERESTS_ENTRY"
+                                    value="Book and movie reviews">
+                                <label for="reviews">Book & Movie Reviews</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="entry.YOUR_PHONE_ENTRY" required>
+                    </div>
+                    <button type="submit" class="submit-button">REGISTER NOW</button>
+                </form>
+                <p style="margin-top: 2rem; color: var(--parchment); opacity: 0.7; font-size: 0.9rem;">
+                    * Note: Replace the entry IDs in the form action URL and name attributes with your actual Google
+                    Form entry IDs
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title fade-in">Get In Touch</h2>
+        <div class="divider"></div>
+        <div class="contact-content fade-in">
+            <p class="contact-info">
+                Have questions? Want to collaborate? We'd love to hear from you.
+            </p>
+            <p class="contact-info">
+                Email us at: <a href="mailto:collabinkspire@gmail.com"
+                    class="contact-email">collabinkspire@gmail.com</a>
+            </p>
+            <div class="social-links">
+                <a href="#" title="Instagram">📷</a>
+                <a href="#" title="LinkedIn">💼</a>
+                <a href="#" title="WhatsApp">💬</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">INKSPIRE</div>
+        <p class="footer-text">Voice • Vision • Verse</p>
+        <p class="footer-text" style="margin-top: 1rem;">JSS Academy of Technical Education</p>
+        <p class="footer-text" style="margin-top: 0.5rem;">© 2026 INKSPIRE. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
